@@ -1,10 +1,6 @@
 # SBCA: Temporally Coupled Acoustic–Semantic Fusion for Cognitive Impairment Screening
 
-This repository is the public code entry for our work, **“Temporally Coupled
-Acoustic–Semantic Fusion Measurement Framework for Cognitive Impairment
-Screening.”** The work explores how acoustic and linguistic cues can be
-modelled jointly, with their temporal relationship taken into account, for
-cognitive impairment screening.
+This repository is the public code entry for our work, **“Temporally Coupled Acoustic–Semantic Fusion Measurement Framework for Cognitive Impairment Screening.”** The work explores how acoustic and linguistic cues can be modelled jointly, with their temporal relationship taken into account, for cognitive impairment screening.
 
 ## Repository structure
 
@@ -24,25 +20,21 @@ cognitive impairment screening.
   Package initialization.
 
 - **`sbca_open/encoders.py`**  
-  The acoustic and semantic encoding paths. It contains the TFA-ResNet acoustic
-  backbone, acoustic token projection, BERT semantic encoder wrapper, and the
-  layer-adaptive fine-tuning helper.
+  The acoustic and semantic encoding paths. It contains the TFA-ResNet acoustic backbone, acoustic token projection, BERT semantic encoder wrapper, and the layer-adaptive fine-tuning helper.
 
 - **`sbca_open/sbca.py`**  
-  The core SBCA module: the temporal-locality prior together with the
-  bidirectional, gated acoustic–semantic coupling block.
+  The core SBCA module: the temporal-locality prior together with the bidirectional, gated acoustic–semantic coupling block.
 
 - **`sbca_open/model.py`**  
-  The top-level SBCA classifier. It connects the encoders, SBCA and the
-  prediction head, and returns the screening logits.
+  The top-level SBCA classifier. It connects the encoders, SBCA and the prediction head, and returns the screening logits.
 
 ## Coming soon
 
 Further components are being prepared and will be released in future updates.
 These are expected to include:
 
-- data preparation and timestamp construction utilities;
-- training and evaluation interfaces;
+- further data preparation and preprocessing utilities;
+- extended support for training, evaluation and inference;
 - expanded documentation and usage examples.
 
 ## Citation
